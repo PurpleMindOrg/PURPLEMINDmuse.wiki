@@ -13,6 +13,8 @@ Always test locally, before deploying to staging.
 
 Muse is deployed to Heroku-Staging automatically after a push to the Master Branch. [ Codeship will perform various Continuous Integration Tests on your code before it passes deployment ] 
 
+![](https://purplemind.nyc3.digitaloceanspaces.com/Screen%20Shot%202017-11-13%20at%2015.34.26.png)
+
 You may wish to read about: 
  - Using Git from [the command line](https://github.com/codepath/ios_guides/wiki/Using-Git-with-Terminal) 
  - Using Git [with Pycharm](https://www.jetbrains.com/help/pycharm/using-git-integration.html)
