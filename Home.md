@@ -27,6 +27,9 @@ git push
 ```
  #### Staging
 Staging is accesible from: development-env.purplemind.io and it is restricted to developers who are a member of the PURPLEMIND Github Organisation. 
+
+**When successfully deployed, PM Github bot will ping slack**
+![](https://purplemind.nyc3.digitaloceanspaces.com/Screen%20Shot%202017-11-13%20at%2015.36.12.png)
 #### Production
 Prod resides on 
 ```sh
